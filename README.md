@@ -18,6 +18,10 @@ applications. It is
 
 - LibPrintf
 
+## Libraries and Keywords
+
+To get library and keyword files to use with this demo please contact picovoice at https://picovoice.ai/contact.
+
 ## AccessKey
 
 The Porcupine SDK requires a valid `AccessKey` at initialization. `AccessKey`s act as your credentials when using Porcupine SDKs.
